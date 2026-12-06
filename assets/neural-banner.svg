@@ -1,0 +1,32 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#100c20"/>
+      <stop offset="100%" stop-color="#301c49"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ad8ad9" opacity=".09"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="240" rx="12" fill="url(#background)"/>
+  <rect width="900" height="240" rx="12" fill="url(#grid)"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="450" y="65" fill="#ffffff" font-size="33" letter-spacing="4" font-weight="600">ROMINA ADHAMI</text>
+    <text x="450" y="102" fill="#d9c2ff" font-size="21">Neuroscience × Engineering × AI</text>
+    <text x="450" y="130" fill="#aa98c2" font-size="11" letter-spacing="3">COMPUTATIONAL &amp; EXPERIMENTAL NEUROSCIENCE</text>
+  </g>
+
+  <g fill="none" stroke="#a78bfa" opacity=".22" stroke-width="1.2">
+    <path d="M0 180 Q45 150 90 180 T180 180 T270 180 T360 180 T450 180 T540 180 T630 180 T720 180 T810 180 T900 180"/>
+    <path d="M0 190 Q60 220 120 190 T240 190 T360 190 T480 190 T600 190 T720 190 T840 190 T960 190"/>
+  </g>
+
+  <path d="M0 180 H85 L92 176 L99 184 L106 148 L113 213 L120 171 L128 180 H235 L242 175 L249 185 L256 143 L263 215 L270 170 L278 180 H425 L432 176 L439 185 L446 151 L453 209 L460 172 L468 180 H600 L607 175 L614 185 L621 141 L628 216 L635 170 L643 180 H770 L777 176 L784 184 L791 149 L798 211 L805 171 L813 180 H900"
+    stroke="#c4a0ff"
+    stroke-width="2"
+    fill="none"
+    stroke-linejoin="round"/>
+</svg>
