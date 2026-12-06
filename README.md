@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./assets/neural-banner.svg" alt="Romina Adhami — Neuroscience, Engineering and AI" width="100%">
+  <img src="./assets/neural-banner.gif" alt="Romina Adhami — Neuroscience, Engineering and AI" width="100%">
 </p>
 
 ### About Me
